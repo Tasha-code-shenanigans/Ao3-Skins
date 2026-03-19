@@ -1,0 +1,159 @@
+#workskin {
+  color: 1e1956;
+  position: relative;
+  margin: none;
+  padding: 10px 20px;
+  border-width: 5px;
+  border-style: none double;
+  border-color: #D0FFC1;
+}
+
+#workskin h1 {
+  font-family: "Lucida Handwriting", Lucida Calligraphy, cursive;
+  font-size: 2.2 em;
+  background: linear-gradient(to top, #52EBAE, #2B609E);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding: 5px;
+}
+
+#workskin .titledecorleft {
+  display: inline-block;
+  background-image: url("https://i.postimg.cc/9fWGWd0W/bottomdivider-CN-2.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 2em;
+  width: 3em;
+}
+
+#workskin .titledecorleft:after {
+  content: "\00a0";
+  visibility: hidden;
+}
+
+#workskin .titledecorright {
+  display: inline-block;
+  background-image: url("https://i.postimg.cc/fbwxwcyz/bottomdivider-CN-3.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 2em;
+  width: 3em;
+}
+
+#workskin .titledecorright:after {
+  content: "\00a0";
+  visibility: hidden;
+}
+
+#workskin h2 {
+  font-family: "Lucida Handwriting", Lucida Calligraphy, cursive;
+  font-size: 2.5em;
+  background: linear-gradient(to top, #52EBAE, #2B609E, #001885);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding: 5px 15px;
+}
+
+#workskin h3,
+#workskin h4,
+#workskin h5,
+#workskin h6 {
+  font-family: "Lucida Calligraphy", cursive;
+  font-weight: bold;
+  color: #C08B47;
+  text-align: center;
+}
+
+#workskin a {
+  font-family: "Lucida Calligraphy", cursive;
+  color: #C08B47;
+}
+
+#workskin .handwritten {
+  font-size: 1.1em;
+  font-family: "Lucida Calligraphy", cursive;
+}
+
+#workskin hr {
+  height: unset !important;
+  width: 100% !important;
+  color: inherit !important;
+  background: inherit !important;
+  padding: 5px !important;
+  text-align: center !important;
+  border: 0 !important;
+  margin: 2em 0 !important;
+}
+
+#workskin hr::before {
+  content: none !important;
+}
+
+#workskin hr::after {
+  content: "── · ✾ · ─ ·𖥸· ─ · ✾ · ──" !important;
+  background: linear-gradient(to right, #52EBAE, #2B609E);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding: 5px;
+  font-size: 1.2em;
+}
+
+#workskin .chapter .preface {
+  border: none;
+}
+
+#workskin .chapter .preface::before {
+  content: "";
+  display: block;
+  background-image: url("https://i.postimg.cc/KvGFD41R/bottomdivider-CN.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 500px;
+  height: 100px;
+  margin: 0 auto;
+  max-width: 75%;
+}
+
+#workskin details > summary {
+  border-radius: 10px;
+  font-size: 1.1em;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  font-weight: bold;
+  color: white;
+  background: #067478;
+  padding: 0px 20px 0px;
+  margin: 10px;
+  text-align: left;
+  box-shadow: 2px 2px  4px #888888;
+  cursor: pointer;
+}
+
+#workskin details > p {
+  padding: 4px;
+  margin: 0;
+}
+
+#workskin details>summary {
+  list-style-type: none;
+}
+
+#workskin details>summary::-webkit-details-marker {
+  display: none;
+}
+
+#workskin details>summary::before {
+  content: '▷';
+  font-size: 1.1em;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  font-weight: bold;
+  margin-right: 5px;
+  color: white;
+}
+
+#workskin details[open]>summary::before {
+  content: '▽';
+  font-size: 1.1em;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  font-weight: bold;
+  color: white;
+}
