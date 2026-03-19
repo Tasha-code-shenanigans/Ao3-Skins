@@ -1,0 +1,95 @@
+#workskin h1 {
+  font-family: "Garamond", serif, Helvetica, sans-serif;
+  font-size: 3em;
+  font-variant: small-caps;
+  font-weight: bold;
+  color: #2B7E24;
+  padding: 15px;
+}
+
+#workskin h2 {
+  font-family: "Garamond", serif, Helvetica, sans-serif;
+  font-size: 2 em;
+  font-variant: small-caps;
+  color: #2B7E24;
+  padding: 5 px;
+  text-align: center;
+}
+
+#workskin h3,
+#workskin h4,
+#workskin h5,
+#workskin h6 {
+  font-family: "Lucida Calligraphy", cursive;
+  font-weight: bold;
+  color: #ADA841;
+}
+
+#workskin a {
+  font-family: "Lucida Calligraphy", cursive;
+  color: #ADA841;
+}
+
+#workskin strong {
+  font-size: 1.1em;
+  color: #2B7E24;
+}
+
+#workskin .quote {
+  color: #2B7E24;
+  font-variant: small-caps;
+  font-size: 1.8em;
+  text-align: center;
+}
+
+#workskin .divider {
+  color: #ADA841;
+  font-size: 1.2em;
+  text-align: center;
+}
+
+#workskin .blackgreen {
+  color: #101B0F;
+}
+
+#workskin .maingreen {
+  color: #2B7E24;
+}
+
+#workskin .lightgreen1 {
+  color: #A0D39C;
+}
+
+#workskin .lightgreen2 {
+  color: #C8E7C5;
+}
+
+#workskin .gold {
+  color: #ADA841;
+}
+
+#workskin .printed {
+  font-size: 1.1em;
+  font-family: "Courier New", Helvetica, monospace;
+  background: #FFFFFF;
+  color: black;
+  padding: 5px;
+}
+
+#workskin .handwritten {
+  font-size: 1.1em;
+  font-family: "Lucida Calligraphy", cursive;
+  background: #FFFFFF;
+  color: black;
+  padding: 5px;
+}
+
+#workskin table,
+#workskin th,
+#workskin td {
+  border: 1px solid black;
+  font-family: "Courier New", Helvetica, monospace;
+  background: #FFFFFF;
+  color: black;
+  padding: 5px;
+}
