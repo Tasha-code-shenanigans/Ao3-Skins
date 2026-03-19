@@ -1,0 +1,197 @@
+#workskin {
+  padding: 10px 20px;
+  border-width: 2px;
+  border-style: none solid;
+  border-color: #5373A9;
+}
+
+#workskin h1,
+#workskin h2 {
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  font-size: 3em;
+  background: linear-gradient(to right, #ac0f29, #3D49A9, #5373A9);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  padding: 15px;
+}
+
+#workskin h3,
+#workskin h4,
+#workskin h5,
+#workskin h6 {
+  font-family: "Lucida Calligraphy", cursive;
+  font-weight: bold;
+  color: #ac0f29;
+  text-align: center;
+}
+
+#workskin .chapter .preface .title {
+  padding: 1em;
+  font-size: 1.8em;
+}
+
+#workskin .preface .byline {
+  margin-bottom: 1em;
+}
+
+#workskin .preface .byline::after {
+  content: "";
+  display: block;
+  background-image: url("https://i.postimg.cc/0QLXZ4Wc/swtumblrdivider-1.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 256px;
+  height: 40px;
+  margin: 0.5em auto;
+}
+
+#workskin a {
+  font-family: "Lucida Calligraphy", cursive;
+  color: #ac0f29;
+}
+
+#workskin .outgoing {
+  border: 2px solid #5373A9;
+  border-radius: 10px;
+  font-size: 1.1em;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  font-weight: bold;
+  color: black;
+  background: #B8DBFF;
+  padding: 0px 20px 0px;
+  margin: 10px 0;
+  width: 80%;
+  text-align: right;
+  box-shadow: 2px 2px  4px #888888;
+}
+
+#workskin .incoming {
+  border: 2px solid #A2A5A9;
+  border-radius: 10px;
+  font-size: 1.1em;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  font-weight: bold;
+  color: black;
+  background: #E1E6E8;
+  padding: 0px 20px 0px;
+  margin: 10px 0;
+  width: 80%;
+  text-align: left;
+  box-shadow: 2px 2px  4px #888888;
+}
+
+#workskin .draftblue {
+  color: #5373A9;
+  font-family: "Courier New";
+}
+
+#workskin .messagedraft {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 20px;
+  font-size: 1.1em;
+  font-family: "Trebuchet MS", Helvetica, sans-serif;
+  font-weight: bold;
+  color: black;
+  background: #EBF1FF;
+  box-shadow: 2px 2px  4px #888888;
+  margin: 10px 0;
+  padding: 10px;
+  width: 80%;
+  text-align: left;
+}
+
+#workskin .voiceicon {
+  background-image: url("https://i.postimg.cc/YCbg9CHP/messageicons.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  min-width: 3em;
+  align-items: center;
+}
+
+#workskin .voiceicon:after {
+  content: "\00a0";
+  visibility: hidden;
+}
+
+#workskin .printed {
+  font-size: 1.1em;
+  font-family: "Courier New", Helvetica, monospace;
+  background: #FFFFFF;
+  color: black;
+  padding: 5px;
+}
+
+#workskin .mathpaper {
+  background-image: url("https://i.postimg.cc/4dz7jxXH/mathgridtranspbg.png");
+  background-size: 30% auto;
+  background-repeat: repeat;
+}
+
+#workskin .handwritten {
+  font-size: 1.1em;
+  font-family: Verdana, "Comic sans", serif;
+  padding: 10px;
+  border-left-style: solid;
+  border-width: 1px;
+  border-color: #C21B31;
+  width: 80%;
+  margin: 2em;
+}
+
+#workskin .cursivehand {
+  font-size: 1.1em;
+  font-family: "Lucida Calligraphy", cursive;
+}
+
+#workskin table,
+#workskin th,
+#workskin td {
+  border: 1px solid black;
+  font-family: "Courier New", Helvetica, monospace;
+  background: #FFFFFF;
+  color: black;
+  padding: 5px;
+}
+
+#workskin hr {
+  height: unset !important;
+  width: 100% !important;
+  color: inherit !important;
+  background: inherit !important;
+  padding: 2em inherit;
+  text-align: center !important;
+  border: 0 !important;
+  margin: 2em 0 !important;
+}
+
+#workskin hr::before {
+  content: none !important;
+}
+
+#workskin hr::after {
+  content: "";
+  display: block;
+  background-image: url("https://i.postimg.cc/gjtrLfY9/dividersswcirles-1.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 256px;
+  height: 40px;
+  margin: 0 auto;
+}
+
+#workskin .chapter .preface {
+  border: none;
+}
+
+#workskin .chapter .preface .end::before {
+  content: "";
+  display: block;
+  background-image: url("https://i.postimg.cc/0QLXZ4Wc/swtumblrdivider-1.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 256px;
+  height: 40px;
+  margin: 0.5em auto;
+}
