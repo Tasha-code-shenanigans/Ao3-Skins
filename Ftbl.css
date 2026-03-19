@@ -1,0 +1,113 @@
+#workskin {
+  padding: 10px 20px;
+  border-width: 5px;
+  border-style: none double;
+  border-color: #FFEFB9;
+}
+
+#workskin h1,
+#workskin h2 {
+  font-family: 'Copperplate Gothic', serif;
+  font-size: 3em;
+  font-variant: small-caps;
+  background: radial-gradient( #BA540B 0%,#DCA262 30%, #FFEFB9 60%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin: 0;
+}
+
+#workskin h3,
+#workskin h4,
+#workskin h5,
+#workskin h6 {
+  font-family: "Lucida Calligraphy", cursive;
+  font-weight: bold;
+  color: #373E91;
+  text-align: center;
+}
+
+#workskin a {
+  font-family: "Lucida Calligraphy", cursive;
+  color: #373E91;
+}
+
+#workskin .handwritten {
+  font-size: 1.1em;
+  font-family: "Lucida Calligraphy", cursive;
+}
+
+#workskin .titledecorleft {
+  display: inline-block;
+  background-image: url("https://i.imgur.com/GQY8q2m.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 2em;
+  width: 2em;
+  vertical-align: 20%;
+}
+
+#workskin .titledecorleft:after {
+  content: "\00a0";
+  visibility: hidden;
+}
+
+#workskin .titledecorright {
+  display: inline-block;
+  background-image: url("https://i.imgur.com/6yaO2e5.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  height: 2em;
+  width: 2em;
+  vertical-align: 20%;
+}
+
+#workskin .titledecorright:after {
+  content: "\00a0";
+  visibility: hidden;
+}
+
+#workskin .divider {
+  font-size: 1.2em;
+  text-align: center;
+  color: #373E91;
+  padding: 5px;
+  margin: 2px;
+  visibility: hidden;
+}
+
+#workskin hr {
+  height: unset !important;
+  width: 100% !important;
+  color: inherit !important;
+  background: inherit !important;
+  padding: 5 !important;
+  text-align: center !important;
+  border: 0 !important;
+  margin: 2em 0 !important;
+}
+
+#workskin hr::before {
+  content: none !important;
+}
+
+#workskin hr::after {
+  content: "•✦✧• ──•✦•── •✧✦•" !important;
+  font-size: 1.2em;
+  color: #BA540B;
+  margin: 2px;
+}
+
+#workskin .chapter .preface {
+  border: none;
+}
+
+#workskin .chapter .preface .end::before {
+  content: "";
+  display: block;
+  background-image: url("https://i.postimg.cc/MT5WRfnh/wolfowldivider.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+  width: 300px;
+  height: 100px;
+  margin: 1em auto;
+}
