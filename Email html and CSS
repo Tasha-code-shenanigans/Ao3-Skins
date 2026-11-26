@@ -1,0 +1,43 @@
+/*To use this code, you need to create an Ao3 workskin for the work you want to use, or add the CSS portion to an existing one. You can find out how to create a workskin on Ao3 itself, but in short: You go to "Skins", you click "Create new workskin", give it a unique name, and paste in the section under CSS*/
+
+/*CSS code for emails*/
+
+#workskin .emailwrap {
+  border: 2px solid #A2A5A9;
+  border-radius: 10px;
+  color: black;
+  background: #bfccd1;
+  padding: 0px 20px 0px;
+  margin: 10px 0;
+}
+
+#workskin .email {
+  border: 2px solid #A2A5A9;
+  border-radius: 3rem;
+  color: black;
+  background: #bfccd1;
+  padding: 0px 20px 0px;
+  margin: 10px 0;
+  width: 95%;
+  text-align: left;
+  box-shadow: 2px 2px  4px #888888;
+}
+
+#workskin .emailbutton {
+  border-radius: 3rem;
+  background: #74b9e7;
+  padding: 5px 30px;
+  margin: 10px 0;
+  width: fit-content;
+  text-align: left;
+  box-shadow: 2px 2px 4px #888888;
+}
+
+/*Thats the CSS. Currently, the background is a light grey, but you can change it using a color hexcode (replace #bfccd1 above) or change other things if you feel brave. Now for how to actually have an email in your work. For this, you go into your work, apply your workskin (tutorials again on Ao3) and use the html editor. Paste the following template in and replace the email addresses and text with your own, just dont delete the <> or whats in them, they are telling Ao3 to use the correct styling. Happy mailing :)  */
+
+<div class="emailwrap">
+<p> From: <span class="email">Athenasophian@hermaios.com</span></p>
+<p> To: <span class="email">z.sophian@astrapeincorporated.com</span></p><div class="email">
+<p> Subject Line</p></div><div class="email">
+<p>Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet. Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p></div><div class="emailbutton">
+<p>Send</p></div></div>
